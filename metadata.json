@@ -1,0 +1,6 @@
+{
+  "name": "Jordan Hayes Real Estate Marketplace",
+  "description": "A modern, premium Real Estate Marketplace featuring property discovery, interactive search & filters, property detail views with tour booking, and multi-step listing submission by Jordan Hayes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
